@@ -1,5 +1,7 @@
 # Analizador de Partidas de Ajedrez con Stockfish y LLM Local
 
+> **⚠️ Work in Progress:** This project is not ready for use. There are many pending changes and improvements to be made. Expect breaking changes and incomplete functionality.
+
 Este proyecto analiza archivos PGN de partidas de ajedrez, identifica posiciones críticas usando **Stockfish local**, y genera explicaciones usando un modelo LLM local vía Ollama.
 
 ## 🎯 Características
