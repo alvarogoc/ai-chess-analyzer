@@ -1,0 +1,21 @@
+[Event "Live Chess"]
+[Site "Chess.com"]
+[Date "2013.01.02"]
+[Round "-"]
+[White "ics_mono"]
+[Black "ledid"]
+[Result "1-0"]
+[WhiteElo "1339"]
+[BlackElo "1116"]
+[TimeControl "300"]
+[EndTime "1:45:55 PST"]
+[Termination "ics_mono won by checkmate"]
+
+1. e4 d5 2. exd5 c6 3. dxc6 Nxc6 4. d3 Nf6 5. Bf4 e5 6. Bg3 Bd6 7. Nf3 Bg4 8.
+Be2 O-O 9. c3 Re8 10. O-O e4 11. dxe4 Nxe4 12. Bxd6 Nxd6 13. Re1 Rb8 14. Qd3 Bf5
+15. Qd2 Qc7 16. h3 Rbd8 17. Nd4 Bxb1 18. Raxb1 Nf5 19. Rbd1 Ncxd4 20. cxd4 Nxd4
+21. a4 Nf3+ 22. gxf3 Rxd2 23. Rxd2 a5 24. Red1 g6 25. Bb5 Rf8 26. b3 b6 27. Rd3
+Qf4 28. Kg2 h5 29. Rd4 Qg5+ 30. Kh2 Kg7 31. f4 Qf5 32. Kg3 Qc2 33. Bc4 Qf5 34.
+Rd5 Qf6 35. f3 h4+ 36. Kg4 Qf5+ 37. Rxf5 gxf5+ 38. Kxf5 f6 39. Rg1+ Kh6 40. Rg6+
+Kh7 41. Rxf6 Rxf6+ 42. Kxf6 Kh6 43. f5 Kh7 44. Ke7 Kg7 45. f6+ Kh8 46. f7 Kg7
+47. f8=Q+ Kg6 48. Qf6+ Kh5 49. Qg7 b5 50. Kf6 bxc4 51. Qg6# 1-0
