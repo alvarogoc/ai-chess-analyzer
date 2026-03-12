@@ -990,9 +990,12 @@ class ChessGameAnalyzer:
                             pv = line.get('pv', [])
                             score_pawns = score / 100.0
                             
-                            # Convertir variantes a notación algebraica
+                            # Convertir variantes a notación algebraica desde la posición crítica
                             san_variants = []
-                            temp_board = chess.Board()
+                            try:
+                                temp_board = chess.Board(pos['fen_before']) if pos.get('fen_before') else chess.Board()
+                            except Exception:
+                                temp_board = chess.Board()
                             for move_uci in pv[:8]:  # Primeros 8 movimientos
                                 try:
                                     san_move = self._uci_to_san(move_uci, temp_board)
